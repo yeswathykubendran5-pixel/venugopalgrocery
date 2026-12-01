@@ -1,0 +1,51 @@
+[
+  {
+    "orderId": "VG95733438",
+    "customer": {
+      "name": "Karthik Raja",
+      "mobile": "9842109876",
+      "address": "45, Bazaar Street, N. Pudupatti, Namakkal - 637020"
+    },
+    "items": [
+      {
+        "price": 55,
+        "unit": "1 kg",
+        "name": "Ponni Rice (?????)",
+        "id": "g1",
+        "qty": 2
+      },
+      {
+        "price": 25,
+        "unit": "5 pcs pack",
+        "name": "Pens (?????????)",
+        "id": "s2",
+        "qty": 1
+      }
+    ],
+    "total": 135,
+    "paymentMethod": "Cash on Delivery",
+    "status": "Packing",
+    "date": "26/11/2026, 5:52:13 pm"
+  },
+  {
+    "orderId": "VG87003151",
+    "customer": {
+      "name": "Ramesh Kumar",
+      "mobile": "9876543210",
+      "address": "12, Gandhi Road, Chennai"
+    },
+    "items": [
+      {
+        "price": 60,
+        "unit": "1 kg",
+        "name": "Ponni Rice",
+        "id": "p1",
+        "qty": 2
+      }
+    ],
+    "total": 120,
+    "paymentMethod": "Cash on Delivery",
+    "status": "Placed",
+    "date": "26/11/2026, 3:26:43 pm"
+  }
+]

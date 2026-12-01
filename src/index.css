@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply font-sans bg-gray-50; }
+}
+
+/* smooth scroll */
+html { scroll-behavior: smooth; }
+
+/* custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #2E7D32; border-radius: 3px; }
+
+/* product card hover shadow */
+.product-card:hover { box-shadow: 0 8px 30px rgba(46,125,50,.18); }
